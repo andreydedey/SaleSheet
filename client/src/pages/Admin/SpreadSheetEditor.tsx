@@ -189,7 +189,6 @@ export const SpreadSheetEditor = () => {
         <Table className="ring-0 border border-t">
           <TableHeader>
             <TableRow>
-              <TableHead>ID</TableHead>
               <TableHead>Referência</TableHead>
               <TableHead>Definição</TableHead>
               <TableHead>Valor</TableHead>
@@ -199,7 +198,7 @@ export const SpreadSheetEditor = () => {
           <TableBody>
             {products.length === 0 ? (
               <TableRow>
-                <TableCell colSpan={5}>
+                <TableCell colSpan={4}>
                   <Empty>
                     <EmptyHeader>
                       <EmptyMedia>
@@ -216,8 +215,7 @@ export const SpreadSheetEditor = () => {
             ) : (
               products.map((item) => (
                 <TableRow key={item.id}>
-                  <TableCell className="font-medium">{item.id}</TableCell>
-                  <TableCell>{item.reference}</TableCell>
+                  <TableCell className="font-medium">{item.reference}</TableCell>
                   <TableCell>{item.definition?.name}</TableCell>
                   <TableCell className="font-semibold">{formatCents(item.price)}</TableCell>
                   <TableCell className="space-x-2 text-base w-px whitespace-nowrap">
