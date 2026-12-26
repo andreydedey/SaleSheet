@@ -486,7 +486,6 @@ export const IssuedSpreadSheet = () => {
         <Table className="ring-0 border border-t">
           <TableHeader>
             <TableRow>
-              <TableHead>ID</TableHead>
               <TableHead>Referência</TableHead>
               <TableHead>Definição</TableHead>
               <TableHead>Valor</TableHead>
@@ -499,8 +498,7 @@ export const IssuedSpreadSheet = () => {
           <TableBody>
             {products.map((item) => (
               <TableRow key={item.id} className={item.sold ? "bg-green-50 hover:bg-green-50" : ""}>
-                <TableCell className="font-medium">{item.id}</TableCell>
-                <TableCell>{item.reference}</TableCell>
+                <TableCell className="font-medium">{item.reference}</TableCell>
                 <TableCell>{item.definition?.name}</TableCell>
                 <TableCell className="font-semibold">{formatCents(item.price)}</TableCell>
                 <TableCell>
